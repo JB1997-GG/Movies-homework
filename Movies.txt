@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Movies>
+    <Movie>
+        <Title>Mickey 17</Title>
+        <Genre>Sci-Fi</Genre>
+        <Director>
+            <Name>Bong Joon-ho</Name>
+        </Director>
+        <Studio>Warner Bros.</Studio>
+        <Year>2025</Year>
+    </Movie>
+
+    <Movie>
+        <Title>Superman</Title>
+        <Genre>Action</Genre>
+        <Director>
+            <Name>James Gunn</Name>
+        </Director>
+        <Studio>DC Studios</Studio>
+        <Year>2025</Year>
+    </Movie>
+
+    <Movie>
+        <Title>Avatar: Fire and Ash</Title>
+        <Genre>Fantasy</Genre>
+        <Director>
+            <Name>James Cameron</Name>
+        </Director>
+        <Studio>20th Century Studios</Studio>
+        <Year>2025</Year>
+    </Movie>
+
+    <Movie>
+        <Title>Mission: Impossible – The Final Reckoning</Title>
+        <Genre>Thriller</Genre>
+        <Director>
+            <Name>Christopher McQuarrie</Name>
+        </Director>
+        <Studio>Paramount Pictures</Studio>
+        <Year>2025</Year>
+    </Movie>
+
+    <Movie>
+        <Title>Fantastic Four</Title>
+        <Genre>Adventure</Genre>
+        <Director>
+            <Name>Matt Shakman</Name>
+        </Director>
+        <Studio>Marvel Studios</Studio>
+        <Year>2025</Year>
+    </Movie>
+
+    <Movie>
+        <Title>Zootopia 2</Title>
+        <Genre>Animation</Genre>
+        <Director>
+            <Name>Jared Bush</Name>
+        </Director>
+        <Studio>Walt Disney Animation Studios</Studio>
+        <Year>2025</Year>
+    </Movie>
+
+    <Movie>
+        <Title>Wicked: For Good</Title>
+        <Genre>Musical</Genre>
+        <Director>
+            <Name>Jon M. Chu</Name>
+        </Director>
+        <Studio>Universal Pictures</Studio>
+        <Year>2025</Year>
+    </Movie>
+
+    <Movie>
+        <Title>Jurassic World: Rebirth</Title>
+        <Genre>Mystery</Genre>
+        <Director>
+            <Name>Gareth Edwards</Name>
+        </Director>
+        <Studio>Universal Pictures</Studio>
+        <Year>2025</Year>
+    </Movie>
+
+    <Movie>
+        <Title>Detective Conan Movie 28</Title>
+        <Genre>Crime</Genre>
+        <Director>
+            <Name>Yasuichiro Yamamoto</Name>
+        </Director>
+        <Studio>TMS Entertainment</Studio>
+        <Year>2025</Year>
+    </Movie>
+
+    <Movie>
+        <Title>Ne Zha 2</Title>
+        <Genre>Mythology</Genre>
+        <Director>
+            <Name>Jiaozi</Name>
+        </Director>
+        <Studio>Beijing Enlight Media</Studio>
+        <Year>2025</Year>
+    </Movie>
+</Movies>
